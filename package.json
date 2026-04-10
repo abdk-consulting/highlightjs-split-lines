@@ -1,6 +1,6 @@
 {
   "name": "highlightjs-split-lines",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Split highlight.js highlighted code into individually-sanitized lines",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -9,6 +9,7 @@
     "dist/index.js.map",
     "dist/index.d.ts",
     "dist/index.d.ts.map",
+    "src/index.ts",
     "LICENSE",
     "README.md"
   ],
